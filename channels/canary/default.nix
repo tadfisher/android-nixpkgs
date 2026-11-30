@@ -13089,11 +13089,11 @@
   system-images-android-36-1-android-automotive-playstore-arm64-v8a = mkSrcOnly {
     id = "system-images;android-36.1;android-automotive-playstore;arm64-v8a";
     pname = "system-images-android-36-1-android-automotive-playstore-arm64-v8a";
-    version = "1";
+    version = "2";
     sources = {
       all = {
-        url = "https://dl.google.com/android/repository/sys-img/android-automotive/arm64-v8a-36.1_playstore_r01.zip";
-        sha1 = "878e41029adf8ea6c137a87d4dbadb1a19eb9148";
+        url = "https://dl.google.com/android/repository/sys-img/android-automotive/arm64-v8a-36.1_playstore_r02.zip";
+        sha1 = "a571dd6eaf76f1cbc8478218a270c6a2d4648417";
       };
     };
     displayName = "Android Automotive with Google Play arm64-v8a System Image";
@@ -13107,11 +13107,11 @@
   system-images-android-36-1-android-automotive-playstore-x86-64 = mkSrcOnly {
     id = "system-images;android-36.1;android-automotive-playstore;x86_64";
     pname = "system-images-android-36-1-android-automotive-playstore-x86-64";
-    version = "1";
+    version = "2";
     sources = {
       all = {
-        url = "https://dl.google.com/android/repository/sys-img/android-automotive/x86_64-36.1_playstore_r01.zip";
-        sha1 = "5bfd9673ba42a2aa11cc7a2ffd142bc80a955987";
+        url = "https://dl.google.com/android/repository/sys-img/android-automotive/x86_64-36.1_playstore_r02.zip";
+        sha1 = "63124c81bf84428f7ac328919503179e519840ad";
       };
     };
     displayName = "Android Automotive with Google Play x86_64 System Image";
@@ -13125,11 +13125,11 @@
   system-images-android-36-1-android-automotive-arm64-v8a = mkSrcOnly {
     id = "system-images;android-36.1;android-automotive;arm64-v8a";
     pname = "system-images-android-36-1-android-automotive-arm64-v8a";
-    version = "1";
+    version = "2";
     sources = {
       all = {
-        url = "https://dl.google.com/android/repository/sys-img/android-automotive/arm64-v8a-36.1_r01.zip";
-        sha1 = "ac278b4d775ae66d7a5968ccc83f9561d3d4f8d9";
+        url = "https://dl.google.com/android/repository/sys-img/android-automotive/arm64-v8a-36.1_r02.zip";
+        sha1 = "532d20bcdd1196b1938d395a78eda8fe44da5d88";
       };
     };
     displayName = "Android Automotive with Google APIs arm64-v8a System Image";
@@ -13143,11 +13143,11 @@
   system-images-android-36-1-android-automotive-x86-64 = mkSrcOnly {
     id = "system-images;android-36.1;android-automotive;x86_64";
     pname = "system-images-android-36-1-android-automotive-x86-64";
-    version = "1";
+    version = "2";
     sources = {
       all = {
-        url = "https://dl.google.com/android/repository/sys-img/android-automotive/x86_64-36.1_r01.zip";
-        sha1 = "29338babe8f39b3ccbfbf01b954b003a28b1255b";
+        url = "https://dl.google.com/android/repository/sys-img/android-automotive/x86_64-36.1_r02.zip";
+        sha1 = "a326708cbc1def327b1bd69c3fc6da6d4f855d4b";
       };
     };
     displayName = "Android Automotive with Google APIs x86_64 System Image";
