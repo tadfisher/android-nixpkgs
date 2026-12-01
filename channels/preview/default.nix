@@ -6390,6 +6390,36 @@
     };
     xml = ./ndk-30-0-16248370.xml;
   };
+  ndk-31-0-16996043 = mkNdk {
+    id = "ndk;31.0.16996043";
+    pname = "ndk-31-0-16996043";
+    version = "31.0.16996043-rc1";
+    sources = {
+      x86_64-linux = {
+        url = "https://dl.google.com/android/repository/android-ndk-r31-beta1-linux-x86_64.zip";
+        sha1 = "2447e89ff0cba8cfd78a8d9cc5030a8fb9c20c40";
+      };
+      aarch64-linux = {
+        url = "https://dl.google.com/android/repository/android-ndk-r31-beta1-linux-arm64.zip";
+        sha1 = "be1d2d5505fcee614bb81e43b77abf06b8751be3";
+      };
+      darwin = {
+        url = "https://dl.google.com/android/repository/android-ndk-r31-beta1-darwin.zip";
+        sha1 = "6e7e5dde6e0b7c3fe7c4ef8fa8a4958ac59a99b5";
+      };
+      windows = {
+        url = "https://dl.google.com/android/repository/android-ndk-r31-beta1-windows.zip";
+        sha1 = "e2881e9df4ef2b150c5aeb01a7a310ee36d301cb";
+      };
+    };
+    displayName = "NDK (Side by side) 31.0.16996043";
+    path = "ndk/31.0.16996043";
+    license = {
+      id = "android-sdk-preview-license";
+      hash = "84831b9409646a918e30573bab4c9c91346d8abd";
+    };
+    xml = ./ndk-31-0-16996043.xml;
+  };
   platform-tools = mkPlatformTools {
     id = "platform-tools";
     pname = "platform-tools";
