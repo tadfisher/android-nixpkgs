@@ -3638,6 +3638,36 @@
     };
     xml = ./cmdline-tools-23-0.xml;
   };
+  cmdline-tools-24-0 = mkCmdlineTools {
+    id = "cmdline-tools;24.0";
+    pname = "cmdline-tools-24-0";
+    version = "24";
+    sources = {
+      linux = {
+        url = "https://dl.google.com/android/repository/commandlinetools-linux-17093898_latest.zip";
+        sha1 = "004febf4fc1c08a429c3a8bb9811ce5b48c69652";
+      };
+      x86_64-darwin = {
+        url = "https://dl.google.com/android/repository/commandlinetools-mac_x86_64-17093898_latest.zip";
+        sha1 = "cb496b3939f2e07eb999cf766d5201641c485d2f";
+      };
+      aarch64-darwin = {
+        url = "https://dl.google.com/android/repository/commandlinetools-mac_arm64-17093898_latest.zip";
+        sha1 = "5b48dd166df0f8c1fd468a2420f1b763df069a9c";
+      };
+      windows = {
+        url = "https://dl.google.com/android/repository/commandlinetools-win-17093898_latest.zip";
+        sha1 = "967ec3b35648fec8bb5720e2745b04073767a1ce";
+      };
+    };
+    displayName = "Android SDK Command-line Tools";
+    path = "cmdline-tools/24.0";
+    license = {
+      id = "android-sdk-license";
+      hash = "24333f8a63b6825ea9c5514f83c2829b004d1fee";
+    };
+    xml = ./cmdline-tools-24-0.xml;
+  };
   cmdline-tools-3-0 = mkCmdlineTools {
     id = "cmdline-tools;3.0";
     pname = "cmdline-tools-3-0";
@@ -3823,23 +3853,23 @@
   cmdline-tools-latest = mkCmdlineTools {
     id = "cmdline-tools;latest";
     pname = "cmdline-tools-latest";
-    version = "23";
+    version = "24";
     sources = {
       linux = {
-        url = "https://dl.google.com/android/repository/commandlinetools-linux-16111833_latest.zip";
-        sha1 = "e025545c62a8e64c7559119566a569fb1dec5f60";
+        url = "https://dl.google.com/android/repository/commandlinetools-linux-17093898_latest.zip";
+        sha1 = "004febf4fc1c08a429c3a8bb9811ce5b48c69652";
       };
       x86_64-darwin = {
-        url = "https://dl.google.com/android/repository/commandlinetools-mac_x86_64-16111833_latest.zip";
-        sha1 = "112cf9618794a997ff273537d55bee02c22abffe";
+        url = "https://dl.google.com/android/repository/commandlinetools-mac_x86_64-17093898_latest.zip";
+        sha1 = "cb496b3939f2e07eb999cf766d5201641c485d2f";
       };
       aarch64-darwin = {
-        url = "https://dl.google.com/android/repository/commandlinetools-mac_arm64-16111833_latest.zip";
-        sha1 = "ad03dc49bfacfd52c110b14104ea548b8a07e830";
+        url = "https://dl.google.com/android/repository/commandlinetools-mac_arm64-17093898_latest.zip";
+        sha1 = "5b48dd166df0f8c1fd468a2420f1b763df069a9c";
       };
       windows = {
-        url = "https://dl.google.com/android/repository/commandlinetools-win-16111833_latest.zip";
-        sha1 = "57d04f2d75eb8e8fffc5000a987e5de4b5a63e9d";
+        url = "https://dl.google.com/android/repository/commandlinetools-win-17093898_latest.zip";
+        sha1 = "967ec3b35648fec8bb5720e2745b04073767a1ce";
       };
     };
     displayName = "Android SDK Command-line Tools (latest)";
@@ -14595,6 +14625,42 @@
       hash = "24333f8a63b6825ea9c5514f83c2829b004d1fee";
     };
     xml = ./system-images-android-37-2-beta3-google-apis-ps16k-x86-64.xml;
+  };
+  system-images-android-37-2-android-wear-signed-arm64-v8a = mkSrcOnly {
+    id = "system-images;android-37.2;android-wear-signed;arm64-v8a";
+    pname = "system-images-android-37-2-android-wear-signed-arm64-v8a";
+    version = "1";
+    sources = {
+      all = {
+        url = "https://dl.google.com/android/repository/sys-img/android-wear/arm64-v8a-37.2_signed_r01.zip";
+        sha1 = "8e0d938e4c8fc6670b5072a42ecd76e1adbb8763";
+      };
+    };
+    displayName = "Wear OS 7.1 ARM 64 v8a System Image (signed)";
+    path = "system-images/android-37.2/android-wear-signed/arm64-v8a";
+    license = {
+      id = "android-sdk-license";
+      hash = "24333f8a63b6825ea9c5514f83c2829b004d1fee";
+    };
+    xml = ./system-images-android-37-2-android-wear-signed-arm64-v8a.xml;
+  };
+  system-images-android-37-2-android-wear-signed-x86-64 = mkSrcOnly {
+    id = "system-images;android-37.2;android-wear-signed;x86_64";
+    pname = "system-images-android-37-2-android-wear-signed-x86-64";
+    version = "1";
+    sources = {
+      all = {
+        url = "https://dl.google.com/android/repository/sys-img/android-wear/x86_64-37.2_signed_r01.zip";
+        sha1 = "2d1ec48da8cf97ce334fe60cf8588597141cc79f";
+      };
+    };
+    displayName = "Wear OS 7.1 Intel x86_64 Atom System Image (signed)";
+    path = "system-images/android-37.2/android-wear-signed/x86_64";
+    license = {
+      id = "android-sdk-license";
+      hash = "24333f8a63b6825ea9c5514f83c2829b004d1fee";
+    };
+    xml = ./system-images-android-37-2-android-wear-signed-x86-64.xml;
   };
   system-images-android-37-2-google-apis-playstore-ps16k-arm64-v8a = mkSrcOnly {
     id = "system-images;android-37.2;google_apis_playstore_ps16k;arm64-v8a";
