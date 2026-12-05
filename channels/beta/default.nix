@@ -2574,6 +2574,32 @@
     };
     xml = ./build-tools-37-0-0-rc2.xml;
   };
+  build-tools-38-0-0-rc1 = mkBuildTools {
+    id = "build-tools;38.0.0-rc1";
+    pname = "build-tools-38-0-0-rc1";
+    version = "38-rc1";
+    sources = {
+      linux = {
+        url = "https://dl.google.com/android/repository/build-tools_r38-rc1_linux.zip";
+        sha1 = "4bf823dfab75009ba857253f01a45c7a9362b91d";
+      };
+      windows = {
+        url = "https://dl.google.com/android/repository/build-tools_r38-rc1_windows.zip";
+        sha1 = "f350275e0108c0933a922357f74a6e2728db6753";
+      };
+      darwin = {
+        url = "https://dl.google.com/android/repository/build-tools_r38-rc1_macosx.zip";
+        sha1 = "de81e64928b5587dcfa7c20bd24095d18fdeaeb4";
+      };
+    };
+    displayName = "Android SDK Build-Tools 38-rc1";
+    path = "build-tools/38.0.0-rc1";
+    license = {
+      id = "android-sdk-preview-license";
+      hash = "84831b9409646a918e30573bab4c9c91346d8abd";
+    };
+    xml = ./build-tools-38-0-0-rc1.xml;
+  };
   lightbuild-lightbuild-0-0-10-alpha01 = mkSrcOnly {
     id = "build;lightbuild;0.0.10-alpha01";
     pname = "build-lightbuild-0-0-10-alpha01";
@@ -3901,24 +3927,6 @@
       hash = "24333f8a63b6825ea9c5514f83c2829b004d1fee";
     };
     xml = ./extras-android-m2repository.xml;
-  };
-  extras-google-Android-Emulator-Hypervisor-Driver = mkSrcOnly {
-    id = "extras;google;Android_Emulator_Hypervisor_Driver";
-    pname = "extras-google-Android-Emulator-Hypervisor-Driver";
-    version = "2.2";
-    sources = {
-      windows = {
-        url = "https://dl.google.com/android/repository/aehd-windows_v2.2.zip";
-        sha1 = "b3f53739d1395b19276195466a2fcf95d86a031e";
-      };
-    };
-    displayName = "Android Emulator hypervisor driver (installer)";
-    path = "extras/google/Android_Emulator_Hypervisor_Driver";
-    license = {
-      id = "android-sdk-license";
-      hash = "24333f8a63b6825ea9c5514f83c2829b004d1fee";
-    };
-    xml = ./extras-google-Android-Emulator-Hypervisor-Driver.xml;
   };
   extras-google-admob-ads-sdk = mkSrcOnly {
     id = "extras;google;admob_ads_sdk";
@@ -6901,6 +6909,24 @@
       hash = "24333f8a63b6825ea9c5514f83c2829b004d1fee";
     };
     xml = ./platforms-android-37-2-beta3.xml;
+  };
+  platforms-android-38-0-beta1 = mkSrcOnly {
+    id = "platforms;android-38.0-beta1";
+    pname = "platforms-android-38-0-beta1";
+    version = "1";
+    sources = {
+      all = {
+        url = "https://dl.google.com/android/repository/platform-38.0-beta1_r01.zip";
+        sha1 = "0bb41229c4b7555e33ea75c35aea321c08d10330";
+      };
+    };
+    displayName = "Android SDK Platform 38.0-beta1";
+    path = "platforms/android-38.0-beta1";
+    license = {
+      id = "android-sdk-license";
+      hash = "24333f8a63b6825ea9c5514f83c2829b004d1fee";
+    };
+    xml = ./platforms-android-38-0-beta1.xml;
   };
   platforms-android-4 = mkSrcOnly {
     id = "platforms;android-4";
@@ -13955,6 +13981,78 @@
       hash = "24333f8a63b6825ea9c5514f83c2829b004d1fee";
     };
     xml = ./system-images-android-37-2-google-apis-ps16k-x86-64.xml;
+  };
+  system-images-android-38-0-beta1-google-apis-playstore-ps16k-arm64-v8a = mkSrcOnly {
+    id = "system-images;android-38.0-beta1;google_apis_playstore_ps16k;arm64-v8a";
+    pname = "system-images-android-38-0-beta1-google-apis-playstore-ps16k-arm64-v8a";
+    version = "1";
+    sources = {
+      all = {
+        url = "https://dl.google.com/android/repository/sys-img/google_apis_playstore/arm64-v8a-playstore-ps16k-38.0-beta1_r01.zip";
+        sha1 = "f7d1a97ddf9062e8700147ea23ccda75968e863b";
+      };
+    };
+    displayName = "16 KB Page Size Google Play ARM 64 v8a System Image";
+    path = "system-images/android-38.0-beta1/google_apis_playstore_ps16k/arm64-v8a";
+    license = {
+      id = "android-sdk-arm-dbt-license";
+      hash = "859f317696f67ef3d7f30a50a5560e7834b43903";
+    };
+    xml = ./system-images-android-38-0-beta1-google-apis-playstore-ps16k-arm64-v8a.xml;
+  };
+  system-images-android-38-0-beta1-google-apis-playstore-ps16k-x86-64 = mkSrcOnly {
+    id = "system-images;android-38.0-beta1;google_apis_playstore_ps16k;x86_64";
+    pname = "system-images-android-38-0-beta1-google-apis-playstore-ps16k-x86-64";
+    version = "1";
+    sources = {
+      all = {
+        url = "https://dl.google.com/android/repository/sys-img/google_apis_playstore/x86_64-playstore-ps16k-38.0-beta1_r01.zip";
+        sha1 = "a6df7d25033d98ae5b4b443b31ceeb843b7a70d9";
+      };
+    };
+    displayName = "16 KB Page Size Google Play Intel x86_64 Atom System Image";
+    path = "system-images/android-38.0-beta1/google_apis_playstore_ps16k/x86_64";
+    license = {
+      id = "android-sdk-license";
+      hash = "24333f8a63b6825ea9c5514f83c2829b004d1fee";
+    };
+    xml = ./system-images-android-38-0-beta1-google-apis-playstore-ps16k-x86-64.xml;
+  };
+  system-images-android-38-0-beta1-google-apis-ps16k-arm64-v8a = mkSrcOnly {
+    id = "system-images;android-38.0-beta1;google_apis_ps16k;arm64-v8a";
+    pname = "system-images-android-38-0-beta1-google-apis-ps16k-arm64-v8a";
+    version = "1";
+    sources = {
+      all = {
+        url = "https://dl.google.com/android/repository/sys-img/google_apis/arm64-v8a-ps16k-38.0-beta1_r01.zip";
+        sha1 = "133d79c8da6b84d51d7f1f9487399c0d3208d56b";
+      };
+    };
+    displayName = "16 KB Page Size Google APIs ARM 64 v8a System Image";
+    path = "system-images/android-38.0-beta1/google_apis_ps16k/arm64-v8a";
+    license = {
+      id = "android-sdk-arm-dbt-license";
+      hash = "859f317696f67ef3d7f30a50a5560e7834b43903";
+    };
+    xml = ./system-images-android-38-0-beta1-google-apis-ps16k-arm64-v8a.xml;
+  };
+  system-images-android-38-0-beta1-google-apis-ps16k-x86-64 = mkSrcOnly {
+    id = "system-images;android-38.0-beta1;google_apis_ps16k;x86_64";
+    pname = "system-images-android-38-0-beta1-google-apis-ps16k-x86-64";
+    version = "1";
+    sources = {
+      all = {
+        url = "https://dl.google.com/android/repository/sys-img/google_apis/x86_64-ps16k-38.0-beta1_r01.zip";
+        sha1 = "978b0ade3d4afadee8176d35040c336e59e5de9f";
+      };
+    };
+    displayName = "16 KB Page Size Google APIs Intel x86_64 Atom System Image";
+    path = "system-images/android-38.0-beta1/google_apis_ps16k/x86_64";
+    license = {
+      id = "android-sdk-license";
+      hash = "24333f8a63b6825ea9c5514f83c2829b004d1fee";
+    };
+    xml = ./system-images-android-38-0-beta1-google-apis-ps16k-x86-64.xml;
   };
   system-images-android-CANARY-google-apis-playstore-ps16k-arm64-v8a = mkSrcOnly {
     id = "system-images;android-CANARY;google_apis_playstore_ps16k;arm64-v8a";
