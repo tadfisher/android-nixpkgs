@@ -13179,14 +13179,14 @@
     sources = {
       all = {
         url = "https://dl.google.com/android/repository/sys-img/android-automotive/arm64-v8a-36.1_playstore_r02.zip";
-        sha1 = "a571dd6eaf76f1cbc8478218a270c6a2d4648417";
+        sha1 = "232422a713f267bcccaf8cb64dccae5726d20ee1";
       };
     };
     displayName = "Android Automotive with Google Play arm64-v8a System Image";
     path = "system-images/android-36.1/android-automotive-playstore/arm64-v8a";
     license = {
-      id = "android-sdk-preview-license";
-      hash = "84831b9409646a918e30573bab4c9c91346d8abd";
+      id = "android-sdk-license";
+      hash = "24333f8a63b6825ea9c5514f83c2829b004d1fee";
     };
     xml = ./system-images-android-36-1-android-automotive-playstore-arm64-v8a.xml;
   };
@@ -13197,14 +13197,14 @@
     sources = {
       all = {
         url = "https://dl.google.com/android/repository/sys-img/android-automotive/x86_64-36.1_playstore_r02.zip";
-        sha1 = "63124c81bf84428f7ac328919503179e519840ad";
+        sha1 = "d927b1fde458b9ae3d7b20f7adf0abe0d4fa0be4";
       };
     };
     displayName = "Android Automotive with Google Play x86_64 System Image";
     path = "system-images/android-36.1/android-automotive-playstore/x86_64";
     license = {
-      id = "android-sdk-preview-license";
-      hash = "84831b9409646a918e30573bab4c9c91346d8abd";
+      id = "android-sdk-license";
+      hash = "24333f8a63b6825ea9c5514f83c2829b004d1fee";
     };
     xml = ./system-images-android-36-1-android-automotive-playstore-x86-64.xml;
   };
@@ -13221,8 +13221,8 @@
     displayName = "Android Automotive with Google APIs arm64-v8a System Image";
     path = "system-images/android-36.1/android-automotive/arm64-v8a";
     license = {
-      id = "android-sdk-preview-license";
-      hash = "84831b9409646a918e30573bab4c9c91346d8abd";
+      id = "android-sdk-license";
+      hash = "24333f8a63b6825ea9c5514f83c2829b004d1fee";
     };
     xml = ./system-images-android-36-1-android-automotive-arm64-v8a.xml;
   };
@@ -13239,8 +13239,8 @@
     displayName = "Android Automotive with Google APIs x86_64 System Image";
     path = "system-images/android-36.1/android-automotive/x86_64";
     license = {
-      id = "android-sdk-preview-license";
-      hash = "84831b9409646a918e30573bab4c9c91346d8abd";
+      id = "android-sdk-license";
+      hash = "24333f8a63b6825ea9c5514f83c2829b004d1fee";
     };
     xml = ./system-images-android-36-1-android-automotive-x86-64.xml;
   };
