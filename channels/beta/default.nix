@@ -3883,23 +3883,23 @@
   emulator = mkEmulator {
     id = "emulator";
     pname = "emulator";
-    version = "37.4.2";
+    version = "37.4.3";
     sources = {
       x86_64-linux = {
-        url = "https://dl.google.com/android/repository/emulator-linux_x64-16982698.zip";
-        sha1 = "68cef99afee0bdc875acb671082cb75a46a4ab79";
+        url = "https://dl.google.com/android/repository/emulator-linux_x64-17110731.zip";
+        sha1 = "18ba7cb78633468f25efbe01744c380dd90195e1";
       };
       x86_64-darwin = {
-        url = "https://dl.google.com/android/repository/emulator-darwin_x64-16982698.zip";
-        sha1 = "f15b53eb7f6510514586b5a566deaef902571e72";
+        url = "https://dl.google.com/android/repository/emulator-darwin_x64-17110731.zip";
+        sha1 = "6bb02458fc58a5ed424beb876c8735aaeaa9a106";
       };
       aarch64-darwin = {
-        url = "https://dl.google.com/android/repository/emulator-darwin_aarch64-16982698.zip";
-        sha1 = "c147386c2d621e956ea508a9eb289e06ad7aafc4";
+        url = "https://dl.google.com/android/repository/emulator-darwin_aarch64-17110731.zip";
+        sha1 = "3021ce634bac69d983560e1df57e0dc931d4c275";
       };
       x86_64-windows = {
-        url = "https://dl.google.com/android/repository/emulator-windows_x64-16982698.zip";
-        sha1 = "7c3653178d1c61e073b2c245ece357eda7dd4a03";
+        url = "https://dl.google.com/android/repository/emulator-windows_x64-17110731.zip";
+        sha1 = "8573ba037324ab18def15989bf333e96ff406d4b";
       };
     };
     displayName = "Android Emulator";
@@ -6043,26 +6043,26 @@
   platform-tools = mkPlatformTools {
     id = "platform-tools";
     pname = "platform-tools";
-    version = "37.0.3";
+    version = "37.0.4";
     sources = {
       linux = {
-        url = "https://dl.google.com/android/repository/platform-tools_r37.0.3-linux.zip";
-        sha1 = "e1579b288a7ae4e9bc28dedec6a154d78b3c04ed";
+        url = "https://dl.google.com/android/repository/platform-tools_r37.0.4-linux.zip";
+        sha1 = "ea47cb02c83c6194957d618fe62c3d68bccd7f38";
       };
       darwin = {
-        url = "https://dl.google.com/android/repository/platform-tools_r37.0.3-darwin.zip";
-        sha1 = "d48920e2650321710b4d15d3acd9e277d59cd55b";
+        url = "https://dl.google.com/android/repository/platform-tools_r37.0.4-darwin.zip";
+        sha1 = "d3a7b6bec229a1f6d4a820ca5b22eefbafdeb08f";
       };
       windows = {
-        url = "https://dl.google.com/android/repository/platform-tools_r37.0.3-win.zip";
-        sha1 = "7fea85bc18d0480bc81d3603952d666f49496e5a";
+        url = "https://dl.google.com/android/repository/platform-tools_r37.0.4-win.zip";
+        sha1 = "1f41bf0a29e264e62226a9800c7e5b7c0f2b39e8";
       };
     };
     displayName = "Android SDK Platform-Tools";
     path = "platform-tools";
     license = {
-      id = "android-sdk-license";
-      hash = "24333f8a63b6825ea9c5514f83c2829b004d1fee";
+      id = "android-sdk-preview-license";
+      hash = "84831b9409646a918e30573bab4c9c91346d8abd";
     };
     xml = ./platform-tools.xml;
   };
@@ -6909,6 +6909,24 @@
       hash = "24333f8a63b6825ea9c5514f83c2829b004d1fee";
     };
     xml = ./platforms-android-37-2-beta3.xml;
+  };
+  platforms-android-37-2-ext25 = mkSrcOnly {
+    id = "platforms;android-37.2-ext25";
+    pname = "platforms-android-37-2-ext25";
+    version = "1";
+    sources = {
+      all = {
+        url = "https://dl.google.com/android/repository/platform-37.2-ext25_r01.zip";
+        sha1 = "3587d7a2473cc888b58e99e5dccc2ba40df23b60";
+      };
+    };
+    displayName = "Android SDK Platform 37.2-ext25";
+    path = "platforms/android-37.2-ext25";
+    license = {
+      id = "android-sdk-license";
+      hash = "24333f8a63b6825ea9c5514f83c2829b004d1fee";
+    };
+    xml = ./platforms-android-37-2-ext25.xml;
   };
   platforms-android-38-0-beta1 = mkSrcOnly {
     id = "platforms;android-38.0-beta1";
