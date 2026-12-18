@@ -3214,6 +3214,32 @@
     };
     xml = ./cmake-4-1-2.xml;
   };
+  cmake-4-4-5 = mkPrebuilt {
+    id = "cmake;4.4.5";
+    pname = "cmake-4-4-5";
+    version = "4.4.5";
+    sources = {
+      linux = {
+        url = "https://dl.google.com/android/repository/cmake-4.4.5-linux.zip";
+        sha1 = "3ca6a09505f014957714ad9fced7bf1180920376";
+      };
+      darwin = {
+        url = "https://dl.google.com/android/repository/cmake-4.4.5-darwin.zip";
+        sha1 = "b3496f57ab4d785eb56bf5ca68f83373c94efc77";
+      };
+      windows = {
+        url = "https://dl.google.com/android/repository/cmake-4.4.5-windows.zip";
+        sha1 = "d2130787eda5e5781e58774991d9d1a9f64f782c";
+      };
+    };
+    displayName = "CMake 4.4.5";
+    path = "cmake/4.4.5";
+    license = {
+      id = "android-sdk-license";
+      hash = "24333f8a63b6825ea9c5514f83c2829b004d1fee";
+    };
+    xml = ./cmake-4-4-5.xml;
+  };
   cmdline-tools-1-0 = mkCmdlineTools {
     id = "cmdline-tools;1.0";
     pname = "cmdline-tools-1-0";
