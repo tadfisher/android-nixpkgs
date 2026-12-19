@@ -14088,14 +14088,158 @@
     };
     xml = ./system-images-android-37-2-android-wear-signed-x86-64.xml;
   };
+  system-images-android-37-2-aosp-atd-arm64-v8a = mkSrcOnly {
+    id = "system-images;android-37.2;aosp_atd;arm64-v8a";
+    pname = "system-images-android-37-2-aosp-atd-arm64-v8a";
+    version = "8";
+    sources = {
+      all = {
+        url = "https://dl.google.com/android/repository/sys-img/aosp_atd/arm64-v8a-37.2_r08.zip";
+        sha1 = "86cfa893b983367b880d466457ef2fc60492dc2e";
+      };
+    };
+    displayName = "AOSP ATD ARM 64 System Image";
+    path = "system-images/android-37.2/aosp_atd/arm64-v8a";
+    license = {
+      id = "android-sdk-arm-dbt-license";
+      hash = "859f317696f67ef3d7f30a50a5560e7834b43903";
+    };
+    xml = ./system-images-android-37-2-aosp-atd-arm64-v8a.xml;
+  };
+  system-images-android-37-2-aosp-atd-x86-64 = mkSrcOnly {
+    id = "system-images;android-37.2;aosp_atd;x86_64";
+    pname = "system-images-android-37-2-aosp-atd-x86-64";
+    version = "8";
+    sources = {
+      all = {
+        url = "https://dl.google.com/android/repository/sys-img/aosp_atd/x86_64-37.2_r08.zip";
+        sha1 = "ca0c609a590da920486c8aac6a8c5f5320837954";
+      };
+    };
+    displayName = "AOSP ATD Intel x86_64 Atom System Image";
+    path = "system-images/android-37.2/aosp_atd/x86_64";
+    license = {
+      id = "android-sdk-license";
+      hash = "24333f8a63b6825ea9c5514f83c2829b004d1fee";
+    };
+    xml = ./system-images-android-37-2-aosp-atd-x86-64.xml;
+  };
+  system-images-android-37-2-default-arm64-v8a = mkSrcOnly {
+    id = "system-images;android-37.2;default;arm64-v8a";
+    pname = "system-images-android-37-2-default-arm64-v8a";
+    version = "8";
+    sources = {
+      all = {
+        url = "https://dl.google.com/android/repository/sys-img/android/arm64-v8a-37.2_r08.zip";
+        sha1 = "77e34139ed10c0ba5e562a71785e1f4b3fecdcac";
+      };
+    };
+    displayName = "ARM 64 v8a System Image";
+    path = "system-images/android-37.2/default/arm64-v8a";
+    license = {
+      id = "android-sdk-license";
+      hash = "24333f8a63b6825ea9c5514f83c2829b004d1fee";
+    };
+    xml = ./system-images-android-37-2-default-arm64-v8a.xml;
+  };
+  system-images-android-37-2-default-x86-64 = mkSrcOnly {
+    id = "system-images;android-37.2;default;x86_64";
+    pname = "system-images-android-37-2-default-x86-64";
+    version = "8";
+    sources = {
+      all = {
+        url = "https://dl.google.com/android/repository/sys-img/android/x86_64-37.2_r08.zip";
+        sha1 = "68d95745ade605eebc270bf36df8cfc8a1219349";
+      };
+    };
+    displayName = "Intel x86_64 Atom System Image";
+    path = "system-images/android-37.2/default/x86_64";
+    license = {
+      id = "android-sdk-license";
+      hash = "24333f8a63b6825ea9c5514f83c2829b004d1fee";
+    };
+    xml = ./system-images-android-37-2-default-x86-64.xml;
+  };
+  system-images-android-37-2-google-apis-arm64-v8a = mkSrcOnly {
+    id = "system-images;android-37.2;google_apis;arm64-v8a";
+    pname = "system-images-android-37-2-google-apis-arm64-v8a";
+    version = "8";
+    sources = {
+      all = {
+        url = "https://dl.google.com/android/repository/sys-img/google_apis/arm64-v8a-37.2_r08.zip";
+        sha1 = "ae2c9e84077e69fadb38c65b84fa329b9e830807";
+      };
+    };
+    displayName = "Google APIs ARM 64 v8a System Image";
+    path = "system-images/android-37.2/google_apis/arm64-v8a";
+    license = {
+      id = "android-sdk-arm-dbt-license";
+      hash = "859f317696f67ef3d7f30a50a5560e7834b43903";
+    };
+    xml = ./system-images-android-37-2-google-apis-arm64-v8a.xml;
+  };
+  system-images-android-37-2-google-apis-x86-64 = mkSrcOnly {
+    id = "system-images;android-37.2;google_apis;x86_64";
+    pname = "system-images-android-37-2-google-apis-x86-64";
+    version = "8";
+    sources = {
+      all = {
+        url = "https://dl.google.com/android/repository/sys-img/google_apis/x86_64-37.2_r08.zip";
+        sha1 = "3bb0633af633263a067acfcb31ddc957bdea7656";
+      };
+    };
+    displayName = "Google APIs Intel x86_64 Atom System Image";
+    path = "system-images/android-37.2/google_apis/x86_64";
+    license = {
+      id = "android-sdk-license";
+      hash = "24333f8a63b6825ea9c5514f83c2829b004d1fee";
+    };
+    xml = ./system-images-android-37-2-google-apis-x86-64.xml;
+  };
+  system-images-android-37-2-google-apis-playstore-arm64-v8a = mkSrcOnly {
+    id = "system-images;android-37.2;google_apis_playstore;arm64-v8a";
+    pname = "system-images-android-37-2-google-apis-playstore-arm64-v8a";
+    version = "8";
+    sources = {
+      all = {
+        url = "https://dl.google.com/android/repository/sys-img/google_apis_playstore/arm64-v8a-37.2_r08.zip";
+        sha1 = "b8a193f175c25f0bd2041380a23999ca66c182b5";
+      };
+    };
+    displayName = "Google Play ARM 64 v8a System Image";
+    path = "system-images/android-37.2/google_apis_playstore/arm64-v8a";
+    license = {
+      id = "android-sdk-arm-dbt-license";
+      hash = "859f317696f67ef3d7f30a50a5560e7834b43903";
+    };
+    xml = ./system-images-android-37-2-google-apis-playstore-arm64-v8a.xml;
+  };
+  system-images-android-37-2-google-apis-playstore-x86-64 = mkSrcOnly {
+    id = "system-images;android-37.2;google_apis_playstore;x86_64";
+    pname = "system-images-android-37-2-google-apis-playstore-x86-64";
+    version = "8";
+    sources = {
+      all = {
+        url = "https://dl.google.com/android/repository/sys-img/google_apis_playstore/x86_64-37.2_r08.zip";
+        sha1 = "cef8bd66cee11ce3e219d7585225fb719935d340";
+      };
+    };
+    displayName = "Google Play Intel x86_64 Atom System Image";
+    path = "system-images/android-37.2/google_apis_playstore/x86_64";
+    license = {
+      id = "android-sdk-license";
+      hash = "24333f8a63b6825ea9c5514f83c2829b004d1fee";
+    };
+    xml = ./system-images-android-37-2-google-apis-playstore-x86-64.xml;
+  };
   system-images-android-37-2-google-apis-playstore-ps16k-arm64-v8a = mkSrcOnly {
     id = "system-images;android-37.2;google_apis_playstore_ps16k;arm64-v8a";
     pname = "system-images-android-37-2-google-apis-playstore-ps16k-arm64-v8a";
-    version = "7";
+    version = "8";
     sources = {
       all = {
-        url = "https://dl.google.com/android/repository/sys-img/google_apis_playstore/arm64-v8a-playstore-ps16k-37.2_r07.zip";
-        sha1 = "f122aef335c57a0ae39d0459cc796e56c912029e";
+        url = "https://dl.google.com/android/repository/sys-img/google_apis_playstore/arm64-v8a-playstore-ps16k-37.2_r08.zip";
+        sha1 = "0a4209916d6576a1162fdb86df2c54ad18cc78f9";
       };
     };
     displayName = "16 KB Page Size Google Play ARM 64 v8a System Image";
@@ -14109,11 +14253,11 @@
   system-images-android-37-2-google-apis-playstore-ps16k-x86-64 = mkSrcOnly {
     id = "system-images;android-37.2;google_apis_playstore_ps16k;x86_64";
     pname = "system-images-android-37-2-google-apis-playstore-ps16k-x86-64";
-    version = "7";
+    version = "8";
     sources = {
       all = {
-        url = "https://dl.google.com/android/repository/sys-img/google_apis_playstore/x86_64-playstore-ps16k-37.2_r07.zip";
-        sha1 = "5defe7eeaf0d73c245d76888b298322e90a882b9";
+        url = "https://dl.google.com/android/repository/sys-img/google_apis_playstore/x86_64-playstore-ps16k-37.2_r08.zip";
+        sha1 = "b075f7db33fcb8ac0ae422e3296e5776700b09df";
       };
     };
     displayName = "16 KB Page Size Google Play Intel x86_64 Atom System Image";
@@ -14127,11 +14271,11 @@
   system-images-android-37-2-google-apis-ps16k-arm64-v8a = mkSrcOnly {
     id = "system-images;android-37.2;google_apis_ps16k;arm64-v8a";
     pname = "system-images-android-37-2-google-apis-ps16k-arm64-v8a";
-    version = "7";
+    version = "8";
     sources = {
       all = {
-        url = "https://dl.google.com/android/repository/sys-img/google_apis/arm64-v8a-ps16k-37.2_r07.zip";
-        sha1 = "db54b43ad91356833951d0a468ab6b4e5a2a6db5";
+        url = "https://dl.google.com/android/repository/sys-img/google_apis/arm64-v8a-ps16k-37.2_r08.zip";
+        sha1 = "5972bc50311b31cf67d9156f9938049d8ba9c64f";
       };
     };
     displayName = "16 KB Page Size Google APIs ARM 64 v8a System Image";
@@ -14145,11 +14289,11 @@
   system-images-android-37-2-google-apis-ps16k-x86-64 = mkSrcOnly {
     id = "system-images;android-37.2;google_apis_ps16k;x86_64";
     pname = "system-images-android-37-2-google-apis-ps16k-x86-64";
-    version = "7";
+    version = "8";
     sources = {
       all = {
-        url = "https://dl.google.com/android/repository/sys-img/google_apis/x86_64-ps16k-37.2_r07.zip";
-        sha1 = "19653fc402b2bafb02d1619006970318820e3431";
+        url = "https://dl.google.com/android/repository/sys-img/google_apis/x86_64-ps16k-37.2_r08.zip";
+        sha1 = "1eabe6f94b96c0cf85dbad439b8eecf0ed780ec0";
       };
     };
     displayName = "16 KB Page Size Google APIs Intel x86_64 Atom System Image";
@@ -14159,6 +14303,42 @@
       hash = "24333f8a63b6825ea9c5514f83c2829b004d1fee";
     };
     xml = ./system-images-android-37-2-google-apis-ps16k-x86-64.xml;
+  };
+  system-images-android-37-2-google-atd-arm64-v8a = mkSrcOnly {
+    id = "system-images;android-37.2;google_atd;arm64-v8a";
+    pname = "system-images-android-37-2-google-atd-arm64-v8a";
+    version = "8";
+    sources = {
+      all = {
+        url = "https://dl.google.com/android/repository/sys-img/google_atd/arm64-v8a-37.2_r08.zip";
+        sha1 = "d443c9ebf90ebe4be6015954922ed4437bcdf4a5";
+      };
+    };
+    displayName = "Google APIs ATD ARM 64 System Image";
+    path = "system-images/android-37.2/google_atd/arm64-v8a";
+    license = {
+      id = "android-sdk-arm-dbt-license";
+      hash = "859f317696f67ef3d7f30a50a5560e7834b43903";
+    };
+    xml = ./system-images-android-37-2-google-atd-arm64-v8a.xml;
+  };
+  system-images-android-37-2-google-atd-x86-64 = mkSrcOnly {
+    id = "system-images;android-37.2;google_atd;x86_64";
+    pname = "system-images-android-37-2-google-atd-x86-64";
+    version = "8";
+    sources = {
+      all = {
+        url = "https://dl.google.com/android/repository/sys-img/google_atd/x86_64-37.2_r08.zip";
+        sha1 = "9429b36e1aaf49408460450c36cdd209df14e288";
+      };
+    };
+    displayName = "Google APIs ATD Intel x86_64 Atom System Image";
+    path = "system-images/android-37.2/google_atd/x86_64";
+    license = {
+      id = "android-sdk-license";
+      hash = "24333f8a63b6825ea9c5514f83c2829b004d1fee";
+    };
+    xml = ./system-images-android-37-2-google-atd-x86-64.xml;
   };
   system-images-android-38-0-beta1-google-apis-playstore-ps16k-arm64-v8a = mkSrcOnly {
     id = "system-images;android-38.0-beta1;google_apis_playstore_ps16k;arm64-v8a";
