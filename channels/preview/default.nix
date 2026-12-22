@@ -4294,26 +4294,56 @@
     };
     xml = ./emulators-17204250.xml;
   };
+  emulators-17269585 = mkSrcOnly {
+    id = "emulators;17269585";
+    pname = "emulators-17269585";
+    version = "37.1.12";
+    sources = {
+      x86_64-linux = {
+        url = "https://dl.google.com/android/repository/emulator_linux_x64-17269585.zip";
+        sha1 = "910640f6f515d5eb75e1f1f68ddeacdedfcbefd5";
+      };
+      aarch64-darwin = {
+        url = "https://dl.google.com/android/repository/emulator_darwin_aarch64-17269585.zip";
+        sha1 = "b1d33897a88cdb5c3d148825709a7fc605efa33b";
+      };
+      x86_64-windows = {
+        url = "https://dl.google.com/android/repository/emulator_windows_x64-17269585.zip";
+        sha1 = "5b3b1e7d918c0ae9cf048dc072b1bf42cf24481f";
+      };
+      aarch64-windows = {
+        url = "https://dl.google.com/android/repository/emulator_windows_aarch64-17269585.zip";
+        sha1 = "41514b30e1223731c3819008dd5c095727dbe1c3";
+      };
+    };
+    displayName = "Android Emulator (Preview)";
+    path = "emulators/17269585";
+    license = {
+      id = "android-sdk-preview-license";
+      hash = "84831b9409646a918e30573bab4c9c91346d8abd";
+    };
+    xml = ./emulators-17269585.xml;
+  };
   emulators-latest = mkSrcOnly {
     id = "emulators;latest";
     pname = "emulators-latest";
-    version = "37.1.11";
+    version = "37.1.12";
     sources = {
       x86_64-linux = {
-        url = "https://dl.google.com/android/repository/emulator_linux_x64-17204250.zip";
-        sha1 = "223d17fa5f398c6ca6f689657e5f825a0cc3b025";
+        url = "https://dl.google.com/android/repository/emulator_linux_x64-17269585.zip";
+        sha1 = "910640f6f515d5eb75e1f1f68ddeacdedfcbefd5";
       };
       aarch64-darwin = {
-        url = "https://dl.google.com/android/repository/emulator_darwin_aarch64-17204250.zip";
-        sha1 = "80ace319892b8a002ed339f2f8fd94f8171ac4fe";
+        url = "https://dl.google.com/android/repository/emulator_darwin_aarch64-17269585.zip";
+        sha1 = "b1d33897a88cdb5c3d148825709a7fc605efa33b";
       };
       x86_64-windows = {
-        url = "https://dl.google.com/android/repository/emulator_windows_x64-17204250.zip";
-        sha1 = "a8cf5f4816b0f6c1af5a82fbd417c150456a85da";
+        url = "https://dl.google.com/android/repository/emulator_windows_x64-17269585.zip";
+        sha1 = "5b3b1e7d918c0ae9cf048dc072b1bf42cf24481f";
       };
       aarch64-windows = {
-        url = "https://dl.google.com/android/repository/emulator_windows_aarch64-17204250.zip";
-        sha1 = "7c9acc5316a5059cb13671427555b98242ac7a4d";
+        url = "https://dl.google.com/android/repository/emulator_windows_aarch64-17269585.zip";
+        sha1 = "41514b30e1223731c3819008dd5c095727dbe1c3";
       };
     };
     displayName = "Android Emulator (Preview) (latest)";
