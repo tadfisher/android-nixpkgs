@@ -3935,23 +3935,23 @@
   emulator = mkEmulator {
     id = "emulator";
     pname = "emulator";
-    version = "37.4.4";
+    version = "37.4.5";
     sources = {
       x86_64-linux = {
-        url = "https://dl.google.com/android/repository/emulator-linux_x64-17187113.zip";
-        sha1 = "632639d71ab7f72fd5c4a25c8c1a91371e3027f9";
+        url = "https://dl.google.com/android/repository/emulator-linux_x64-17302827.zip";
+        sha1 = "353722f5ea175d007df3dab42df06b362f51bead";
       };
       x86_64-darwin = {
-        url = "https://dl.google.com/android/repository/emulator-darwin_x64-17187113.zip";
-        sha1 = "e0448bf57b7077d4a97655041260a6abee993306";
+        url = "https://dl.google.com/android/repository/emulator-darwin_x64-17302827.zip";
+        sha1 = "27653cce0924fc91fe57ad81b0df3c1dcf5e7826";
       };
       aarch64-darwin = {
-        url = "https://dl.google.com/android/repository/emulator-darwin_aarch64-17187113.zip";
-        sha1 = "034ca5ffaa0e2ceb515ad6f6ebc2907ed17abbad";
+        url = "https://dl.google.com/android/repository/emulator-darwin_aarch64-17302827.zip";
+        sha1 = "90554c4251af7af25f7fbce7e5652100dfba66e5";
       };
       x86_64-windows = {
-        url = "https://dl.google.com/android/repository/emulator-windows_x64-17187113.zip";
-        sha1 = "f0ee4d8214b4b9354968f99046d47d381600dc2d";
+        url = "https://dl.google.com/android/repository/emulator-windows_x64-17302827.zip";
+        sha1 = "8387a3414862a471f512255f4370c9263b76e984";
       };
     };
     displayName = "Android Emulator";
