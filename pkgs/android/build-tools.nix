@@ -12,7 +12,7 @@
 }:
 
 mkGeneric (
-  lib.optionalAttrs stdenv.isLinux {
+  lib.optionalAttrs stdenv.hostPlatform.isLinux {
     nativeBuildInputs = [
       autoPatchelfHook
       makeWrapper

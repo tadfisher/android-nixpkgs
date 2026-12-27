@@ -14,7 +14,7 @@ let
   inherit (builtins) replaceStrings;
   inherit (lib) hasPrefix recursiveUpdate;
 
-  buildArgs = lib.optionalAttrs stdenv.isLinux (
+  buildArgs = lib.optionalAttrs stdenv.hostPlatform.isLinux (
     if (hasPrefix "cmake;" id || hasPrefix "skiaparser;" id) then
       {
         nativeBuildInputs = [ autoPatchelfHook ];

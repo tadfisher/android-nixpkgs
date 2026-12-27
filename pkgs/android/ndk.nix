@@ -12,11 +12,11 @@
   zlib ? null,
 }:
 
-assert stdenv.isLinux -> autoPatchelfHook != null;
-assert stdenv.isLinux -> bzip2 != null;
-assert stdenv.isLinux -> libxcrypt-legacy != null;
-assert stdenv.isLinux -> ncurses5 != null;
-assert stdenv.isLinux -> zlib != null;
+assert stdenv.hostPlatform.isLinux -> autoPatchelfHook != null;
+assert stdenv.hostPlatform.isLinux -> bzip2 != null;
+assert stdenv.hostPlatform.isLinux -> libxcrypt-legacy != null;
+assert stdenv.hostPlatform.isLinux -> ncurses5 != null;
+assert stdenv.hostPlatform.isLinux -> zlib != null;
 
 package:
 
@@ -24,7 +24,7 @@ let
   versionMajor = builtins.head (builtins.splitVersion package.version);
 in
 
-assert (stdenv.isLinux && lib.versionOlder versionMajor "18") -> libedit != null;
+assert (stdenv.hostPlatform.isLinux && lib.versionOlder versionMajor "18") -> libedit != null;
 
 let
   runtimePaths = lib.makeBinPath (
@@ -54,11 +54,11 @@ let
     nativeBuildInputs = [
       makeWrapper
     ]
-    ++ lib.optionals stdenv.isLinux [
+    ++ lib.optionals stdenv.hostPlatform.isLinux [
       autoPatchelfHook
     ];
 
-    buildInputs = lib.optionals stdenv.isLinux (
+    buildInputs = lib.optionals stdenv.hostPlatform.isLinux (
       [
         bzip2
         libxcrypt-legacy
@@ -74,11 +74,11 @@ let
     postFixup = ''
       patchShebangs .
 
-      ${lib.optionalString (stdenv.isLinux && lib.versionOlder versionMajor "18") ''
+      ${lib.optionalString (stdenv.hostPlatform.isLinux && lib.versionOlder versionMajor "18") ''
         ln -sf ${libedit}/lib/libedit.so $out/toolchains/llvm/prebuilt/linux-x86_64/lib64/libedit.so.2
       ''}
 
-      ${lib.optionalString (stdenv.isLinux) ''
+      ${lib.optionalString (stdenv.hostPlatform.isLinux) ''
         for path in ${toString searchPaths}; do
           addAutoPatchelfSearchPath "$out/$path"
         done
